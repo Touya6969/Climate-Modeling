@@ -1,0 +1,38 @@
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.21.0
+scipy>=1.9.0
+
+# Machine Learning
+scikit-learn>=1.1.0
+xgboost>=1.6.0
+joblib>=1.2.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.10.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.15.0
+
+# Web Application
+Flask>=2.2.0
+Werkzeug>=2.2.0
+
+# Text Analysis
+textblob>=0.17.0
+wordcloud>=1.9.0
+
+# Utilities
+python-dateutil>=2.8.0
+pytz>=2022.1
+
+# Development (Optional)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=5.0.0
+
+# Note: Some versions may need adjustment based on your Python version
+# Tested with Python 3.8+
