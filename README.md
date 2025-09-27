@@ -1,8 +1,8 @@
-# NASA Climate Change Comments Analysis Project
+Climate Modeling Project
 
 A comprehensive machine learning project for NASA climate change social media comments analysis and engagement prediction using Python, Jupyter Notebook, and Flask.
 
-## 🌍 Project Overview
+ Project Overview
 
 This project provides an end-to-end machine learning pipeline for analyzing NASA climate change social media comments and predicting engagement metrics. It includes sentiment analysis, text processing, temporal pattern analysis, engagement prediction modeling, and web applications for interactive predictions.
 
@@ -17,7 +17,7 @@ This project provides an end-to-end machine learning pipeline for analyzing NASA
 - **Web Application**: Flask-based interface for interactive predictions
 - **Ethical Compliance**: Privacy-focused approach with no personal data
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 climate_modeling_project/
@@ -42,7 +42,7 @@ climate_modeling_project/
 └── README.md                  # This file
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -121,7 +121,7 @@ The project expects a CSV file with the following columns (or similar):
 
 If your dataset has different column names, update the notebook accordingly.
 
-## 🤖 Machine Learning Models
+##  Machine Learning Models
 
 The project implements three baseline models:
 
@@ -144,7 +144,7 @@ The project implements three baseline models:
 
 The best model is automatically selected based on test R² score and used for future projections and the web application.
 
-## 📈 Evaluation Metrics
+##  Evaluation Metrics
 
 All models are evaluated using:
 
@@ -153,7 +153,7 @@ All models are evaluated using:
 - **R² Score**: Coefficient of determination (explained variance)
 - **Cross-Validation**: 5-fold CV for robust performance estimation
 
-## 🔮 Future Projections
+##  Future Projections
 
 The project generates climate projections for the next 10 years using:
 
@@ -162,7 +162,7 @@ The project generates climate projections for the next 10 years using:
 - Monte Carlo sampling for scenario generation
 - Confidence intervals and uncertainty quantification
 
-## 🌐 Web Application Features
+##  Web Application Features
 
 The Flask web app provides:
 
@@ -173,7 +173,7 @@ The Flask web app provides:
 - **Error Handling**: Graceful error management
 - **Privacy Compliance**: No personal data collection
 
-## 🛡️ Ethical Considerations
+##  Ethical Considerations
 
 This project follows ethical AI principles:
 
@@ -183,7 +183,7 @@ This project follows ethical AI principles:
 - **Uncertainty**: Cross-validation and confidence intervals provided
 - **Limitations**: Clear documentation of model limitations
 
-## 📋 API Endpoints (Flask App)
+##  API Endpoints (Flask App)
 
 - `GET /`: Main web interface
 - `POST /predict`: Make predictions (JSON API)
@@ -206,7 +206,7 @@ curl -X POST http://localhost:5000/predict \
   }'
 ```
 
-## 🔧 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -232,7 +232,7 @@ curl -X POST http://localhost:5000/predict \
 - Reduce the number of estimators in Random Forest/XGBoost for faster training
 - Use smaller batch sizes for predictions
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Please:
 
@@ -242,11 +242,11 @@ Contributions are welcome! Please:
 4. Add tests if applicable
 5. Submit a pull request
 
-## 📄 License
+##  License
 
 This project is for educational and research purposes. Please ensure you have appropriate permissions for any datasets used.
 
-## 🔗 Additional Resources
+##  Additional Resources
 
 - [NASA Climate Data](https://climate.nasa.gov/evidence/)
 - [Scikit-learn Documentation](https://scikit-learn.org/)
@@ -254,7 +254,7 @@ This project is for educational and research purposes. Please ensure you have ap
 - [Flask Documentation](https://flask.palletsprojects.com/)
 - [Plotly Documentation](https://plotly.com/python/)
 
-## 📞 Support
+##  Support
 
 If you encounter issues:
 
